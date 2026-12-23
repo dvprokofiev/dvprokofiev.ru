@@ -3,4 +3,7 @@
     {{ with $css }}
         <link rel="stylesheet" href="{{ .RelPermalink }}">
     {{ end }}
+    {{ if hugo.IsProduction }}
+        <script defer src="https://stat.dvprokofiev.ru/script.js" data-website-id="40ac4d8f-6084-4286-bd64-94d42518cbb1"></script>
+    {{ end }}
 </head>
